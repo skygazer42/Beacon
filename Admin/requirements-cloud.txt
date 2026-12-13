@@ -10,7 +10,7 @@
 # - Cloud 镜像实际安装 `requirements-cloud.lock`；修改本文件后必须按 lock 文件头部命令重新生成
 
 # Web 框架
-Django==5.2.17
+Django==5.2.20
 
 # 系统监控（控制台首页会展示系统资源）
 # psutil 7.x 提供受支持 Python 版本的 manylinux / musllinux 预编译 wheel，
